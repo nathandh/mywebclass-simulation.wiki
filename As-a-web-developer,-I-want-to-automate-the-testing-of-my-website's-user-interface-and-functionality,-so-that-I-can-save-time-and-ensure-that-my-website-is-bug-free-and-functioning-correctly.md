@@ -24,11 +24,12 @@ Description: The playwright run the automated test scripts, interacting with the
 
 Effort Estimate: 1 week
 
-Assigned To:
+Assigned To: ndh2, jv494, dl349
 
-Priority: Moderate
 
-Status: Not Started
+Priority: Medium
+
+Status: Done
 
 ***
 
@@ -41,11 +42,12 @@ Description: Automated test results identified issues and bugs which are fixed t
 
 Effort Estimate: 2 Weeks
 
-Assigned To:
+Assigned To: ndh2, jv494, dl349
+
 
 Priority: Moderate
 
-Status: Not Started
+Status: In progress
 
 ***
 
@@ -59,11 +61,12 @@ Description: Automated test results identified issues and bugs which are fixed t
 
 Effort Estimate: 2 Weeks
 
-Assigned To:
+Assigned To: dl349
+
 
 Priority: Moderate
 
-Status: Not Started
+Status: Done
 
 
 
