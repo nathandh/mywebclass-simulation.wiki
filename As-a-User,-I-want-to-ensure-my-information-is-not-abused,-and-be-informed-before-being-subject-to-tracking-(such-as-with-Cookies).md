@@ -4,7 +4,7 @@ Acceptance Criteria: Site should inform and prompt the user for acceptance where
 
 Story Point:
 
-Priority
+Priority:
 
 ## List Tasks related to this Story
 1. Create and display a modal to the User to give them information and notice before being tracked.
