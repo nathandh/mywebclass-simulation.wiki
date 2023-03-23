@@ -2,9 +2,9 @@ As a product owner, I want to be able to measure behavior on the site and get in
 
 Acceptance Criteria: The site should have the capability to provide useful insights and data about our Users.
 
-Story Point:
+Story Point: 3
 
-Priority:
+Priority: Low
 
 ## List Tasks related to this Story
 1. Set up and make use of Google Analytics, possibly cookies, and possibly local browser storage of information as needed to glean desired user insights.
