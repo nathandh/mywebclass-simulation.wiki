@@ -4,6 +4,8 @@ Acceptance Criteria: CI/CD is setup on the application pipeline through Docker t
 
 Story Point:
 
+Priority:
+
 ## List Tasks related to this Story
 1. Docker CI/CD Setup
 1. Testing Validation Pipeline
