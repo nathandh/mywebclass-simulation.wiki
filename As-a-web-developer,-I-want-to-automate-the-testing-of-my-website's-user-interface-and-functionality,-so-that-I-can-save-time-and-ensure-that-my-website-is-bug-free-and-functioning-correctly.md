@@ -4,6 +4,8 @@ Acceptance Criteria: All the tests have been completed and the website is bug-fr
 
 Story Point:
 
+Priority:
+
 Automated testing should cover all the major user flows on the website, including the sign-up process, login/logout, and navigation. Automated testing is able to report errors and bugs found during testing.
 
 ## List of Tasks related to this item
