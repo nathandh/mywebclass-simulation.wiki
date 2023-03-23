@@ -1,10 +1,10 @@
 As a User, I want to ensure my information is not abused, and be informed before being subject to tracking (such as with Cookies)."
 
-Acceptance Criteria: Site should inform and prompt the user for acceptance where necessary to ensure compliance with standards such as the GDRP, CCPA, and other local legal entities.
+Acceptance Criteria: The site should inform and prompt the user for acceptance where necessary to ensure compliance with standards such as the GDRP, CCPA, and other local legal entities.
 
-Story Point:
+Story Point: 3
 
-Priority:
+Priority: Low
 
 ## List Tasks related to this Story
 1. Create and display a modal to the User to give them information and notice before being tracked.
@@ -16,7 +16,7 @@ Task Title: Create and display a modal to the User to give them information and 
 
 User Story(s):
 
-As a User, I want to ensure my information is not abused, and be informed before being subject to tracking (such as with Cookies)
+As a User, I want to ensure my information is not abused and be informed before being subject to tracking (such as with Cookies)
 
 Description: Ensure legal compliance in user information handling via modals and user acceptance checks.
 
