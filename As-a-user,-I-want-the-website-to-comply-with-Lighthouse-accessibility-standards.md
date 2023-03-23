@@ -25,6 +25,7 @@ Effort Estimate: 1/2 Sprint (1 week).
 
 Assigned To: ndh2, jv494, dl349
 
+T-shirt size: 5 (Medium)
 
 Priority: Medium
 
