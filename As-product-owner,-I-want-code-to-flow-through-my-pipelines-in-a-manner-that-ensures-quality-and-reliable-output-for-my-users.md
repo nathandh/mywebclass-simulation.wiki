@@ -2,9 +2,9 @@ As product owner, I want code to flow through my pipelines in a manner that ensu
 
 Acceptance Criteria: CI/CD is setup on the application pipeline through Docker to allow high quality code at all time.
 
-Story Point:
+Story Point: 5 
 
-Priority:
+Priority: High
 
 ## List Tasks related to this Story
 1. Docker CI/CD Setup
