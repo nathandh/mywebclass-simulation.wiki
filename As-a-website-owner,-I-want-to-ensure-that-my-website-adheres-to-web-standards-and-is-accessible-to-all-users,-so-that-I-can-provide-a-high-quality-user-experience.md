@@ -21,11 +21,12 @@ Description: Use validator tools to ensure compliance with W3C web standards
 
 Effort Estimate: 1 hour
 
-Assigned To:
+Assigned To: ndh2
+
 
 Priority: Moderate
 
-Status: tbd
+Status: Done
 
 ***
 
@@ -35,11 +36,14 @@ Task Title: Identify errors and warnings in response to the W3C validator tool
 
 User Story: As a web developer, I want to ensure that my website adheres to web standards and is accessible to all users so that I can provide a high-quality user experience and avoid potential issues with usability and search engine optimization.
 
-Description: The web development team identify and address warnings related to W3C validator to ensure that the website  is in compliance with standards
+Description: The web development team identifies and addresses warnings related to W3C validator to ensure that the website  is in compliance with standards
 
 Effort Estimate: 1 hour
-Assigned To:
+
+Assigned To: ndh2
+
 
 Priority: Moderate
-Status: tbd
+
+Status: Done
 
