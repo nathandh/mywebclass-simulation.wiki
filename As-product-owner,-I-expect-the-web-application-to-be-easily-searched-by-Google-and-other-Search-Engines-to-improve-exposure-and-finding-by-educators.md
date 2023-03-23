@@ -24,13 +24,12 @@ Description: Add a basic setup for crawling by Search Engines.
 
 Effort Estimate: 1/2 Sprint (1 week).
 
-Assigned To:
+Assigned To: jv494
+
 
 Priority: Medium
 
-Status: Todo.
-
-Notes: Start TBD.
+Status: Done
 
 ***
 
@@ -49,11 +48,12 @@ Dependencies: None
 
 Effort Estimate: 20 hours
 
-Assigned To:
+Assigned To: ndh2, jv494, dl349
+
 
 Priority: Medium
 
-Status: Not started
+Status: In progress
 
 ***
 
@@ -66,11 +66,12 @@ Description: Effective sitemaps are associated with improved search engine ranki
 
 Effort Estimate: 6 hours
 
-Assigned To:
+Assigned To: jv494
+
 
 Priority: Moderate
 
-Status: Not Started
+Status: Done
 
 
 
