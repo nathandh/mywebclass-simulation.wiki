@@ -2,9 +2,9 @@ As a website owner, I want to make sure that my website is compliant with GDPR r
 
 Acceptance Criteria: The website is in compliance with GDPR regulation
 
-Story Point:
+Story Point: 8
 
-Priority:
+Priority: High
 
 ## List of Tasks related to this item
 1. Scan the website for GDPR compliance by running a GDPR scanner and run a scan to detect any potential GDPR violations.
