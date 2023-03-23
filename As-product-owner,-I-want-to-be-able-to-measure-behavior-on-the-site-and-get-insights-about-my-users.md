@@ -1,18 +1,21 @@
-As product owner, I want to be able to measure behavior on the site and get insights about my users.
+As a product owner, I want to be able to measure behavior on the site and get insights about my users.
 
-Acceptance Criteria: Site should have the capability to provide usage insights and data about our Users.
+Acceptance Criteria: The site should have the capability to provide useful insights and data about our Users.
+
 Story Point:
 
+Priority:
+
 ## List Tasks related to this Story
-1. Setup and make use of Google Analytics, possibly cookies, and possibly local browser storage of information as needed to glean desired user insights.
+1. Set up and make use of Google Analytics, possibly cookies, and possibly local browser storage of information as needed to glean desired user insights.
 
 ***
 
-Task Title: Setup and make use of Google Analytics, possibly cookies, and possibly local browser storage of information as needed to glean desired user insights.
+Task Title: Set up and make use of Google Analytics, possibly cookies, and possibly local browser storage of information as needed to glean desired user insights.
 
 User Story(s):
 
-As product owner, I want to be able to measure behavior on the site and get insights about my users.
+As a product owner, I want to be able to measure behavior on the site and get insights about my users.
 
 Description: Add Google Analytics to Site.
 
