@@ -8,6 +8,7 @@ Acceptance Criteria:
 * The website must provide keyboard navigation options for all interactive elements.
 
 Story Point:
+Priority:
 
 ## List Tasks related to this Story
 1. Run the website through Lighthouse and address any accessibility issues identified by the tool, ensuring the website meets WCAG 2.2 accessibility guidelines.
