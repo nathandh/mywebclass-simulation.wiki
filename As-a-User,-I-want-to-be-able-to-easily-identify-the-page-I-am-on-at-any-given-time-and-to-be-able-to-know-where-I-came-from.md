@@ -7,9 +7,9 @@ Functional User Testing:
 
 Users should be able to visibly see breadcrumbs that represent a logical path of pages visited. Clicking through breadcrumbs should result in visits to expected pages that match the content of what was clicked.
 
-Story Point: Low
+Story Point: 1
 
-Priority: 3
+Priority: Low
 
 ## List Tasks related to this Story
 1. Use Breadcrumbs to track User location and allow Users to be able to easily see where they are on the site.
@@ -28,14 +28,12 @@ Description: Add breadcrumbs to enhance navigation.
 
 Effort Estimate: 1/2 Sprint (1 week).
 
-Assigned To:
+Assigned To: ndh2, jv494, dl349
+
 
 Priority: Medium
 
-Status: Todo.
-
-Notes: Start TBD.
-
+Status: Done
 
 
 
