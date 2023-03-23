@@ -23,6 +23,8 @@ Effort Estimate: 1 Week
 Assigned To: jv494
 
 
+T-Shirt Size: 1 (Tiny)
+
 Priority: High
 
 
