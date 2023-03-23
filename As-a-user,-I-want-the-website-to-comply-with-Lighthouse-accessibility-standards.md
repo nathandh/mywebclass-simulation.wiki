@@ -23,11 +23,10 @@ User Story: As a user, I want the website to comply with Lighthouse accessibilit
 
 Effort Estimate: 1/2 Sprint (1 week).
 
-Assigned To:
+Assigned To: ndh2, jv494, dl349
+
 
 Priority: Medium
 
-Status: Todo.
-
-Notes: Start TBD.
+Status: Done
 
