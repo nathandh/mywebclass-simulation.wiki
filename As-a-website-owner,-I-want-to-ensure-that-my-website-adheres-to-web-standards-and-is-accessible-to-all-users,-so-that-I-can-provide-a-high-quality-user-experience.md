@@ -4,6 +4,8 @@ Acceptance Criteria: The website complies with W3C (World Wide Web Consortium) w
 
 Story Point:
 
+Priority:
+
 ## List of Tasks related to this item
 1. Validate the website by inputting the website URL into the W3C validator tool.
 1. Identify errors and warnings in response to the W3C validator tool and fix error
