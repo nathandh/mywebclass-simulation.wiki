@@ -8,6 +8,7 @@ Acceptance Criteria:
 * The website must provide keyboard navigation options for all interactive elements.
 
 Story Point:
+
 Priority:
 
 ## List Tasks related to this Story
