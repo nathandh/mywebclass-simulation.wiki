@@ -4,6 +4,8 @@ Acceptance criteria: The website should be accessible to anyone with an internet
 
 Story Points:
 
+Priority:
+
 ## List Tasks related to this Story
 1. Enable GitHub Pages by going to the "Settings" tab of your repository, scrolling down to the "GitHub Pages" section, and selecting a source branch (e.g., "main" or "gh-pages").
 
