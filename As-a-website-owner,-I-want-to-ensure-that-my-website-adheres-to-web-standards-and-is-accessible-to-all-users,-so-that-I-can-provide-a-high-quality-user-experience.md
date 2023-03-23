@@ -2,9 +2,9 @@ As a website owner, I want to ensure that my website adheres to web standards an
 
 Acceptance Criteria: The website complies with W3C (World Wide Web Consortium) web standards for HTML, CSS, and other web technologies. The website is optimized for performance, with fast load times and efficient use of resources like images and scripts.
 
-Story Point:
+Story Point: 3
 
-Priority:
+Priority: Low
 
 ## List of Tasks related to this item
 1. Validate the website by inputting the website URL into the W3C validator tool.
