@@ -21,13 +21,12 @@ Description: Add Google Analytics to Site.
 
 Effort Estimate: 1/2 Sprint (1 week).
 
-Assigned To:
+Assigned To: jv494, dl349
+
 
 Priority: Medium
 
-Status: Todo.
-
-Notes: Start TBD.
+Status: Done
 
 
 
