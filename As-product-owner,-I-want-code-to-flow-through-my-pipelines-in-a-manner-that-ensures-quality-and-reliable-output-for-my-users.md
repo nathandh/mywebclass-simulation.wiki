@@ -1,8 +1,8 @@
-As product owner, I want code to flow through my pipelines in a manner that ensures quality and reliable output for my users.
+As a product owner, I want code to flow through my pipelines in a manner that ensures quality and reliable output for my users.
 
-Acceptance Criteria: CI/CD is setup on the application pipeline through Docker to allow high quality code at all time.
+Acceptance Criteria: CI/CD is set up on the application pipeline through Docker to allow high-quality code at all times.
 
-Story Point: 5 
+Story Point: 8
 
 Priority: High
 
@@ -10,7 +10,6 @@ Priority: High
 1. Docker CI/CD Setup
 1. Testing Validation Pipeline
 1. Define build and deployment processes that will be automated by the CI/CD pipeline, including compiling code, running tests, and deploying to a staging or production environment.
-1. Set up a deployment that all members of your team can see to view the progress of the sprint
 1. Measure deployment times and research ways to improve them and implement measurable improvements
 
 ***
@@ -26,13 +25,13 @@ Description: Ensure we manage the application pipeline with Docker for CI/CD.
 
 Effort Estimate: 1 Sprint (2 weeks).
 
-Assigned To:
+Assigned To: ndh2
+
 
 Priority: Medium
 
-Status: Todo.
+Status: Done
 
-Notes: Start TBD.
 
 ***
 
@@ -41,19 +40,18 @@ Task Title: Ensure Tests are Run and Pass Before Deployment
 
 User Story(s):
 
-As product owner, I want code to flow through my pipelines in a manner that ensures quality and reliable output for my users.
+As a product owner, I want code to flow through my pipelines in a manner that ensures quality and reliable output for my users.
 
 Description: Tests must pass for code to reach Prod deployment.
 
 Effort Estimate: 1 Sprint (2 weeks).
 
-Assigned To:
+Assigned To: ndh2, jv494
+
 
 Priority: Medium
 
-Status: Todo.
-
-Notes: Start TBD.
+Status: In progress
 
 ***
 
@@ -62,47 +60,32 @@ Notes: Start TBD.
 
 Task Title: Define build and deployment processes that will be automated by the CI/CD pipeline, including compiling code, running tests, and deploying to a staging or production environment.
 
-User Story: As product owner, I want code to flow through my pipelines in a manner that ensures quality and reliable output for my users.
+User Story: As a product owner, I want code to flow through my pipelines in a manner that ensures quality and reliable output for my users.
 
 Effort Estimate: 1 Week
 
-Assigned To:
+Assigned To: ndh2, jv494, dl349
+
 
 Priority: Moderate
 
-Status: tbd
-
-***
-
-
-
-Task title: Set up a deployment that all members of your team can see to view the progress of the sprint
-
-
-User Story: As product owner, I want code to flow through my pipelines in a manner that ensures quality and reliable output for my users.
-
-Effort Estimate: 1 Week
-
-Assigned To:
-
-Priority: Moderate
-
-Status: tbd
+Status: In progress
 
 ***
 
 
 Task title: Measure deployment times and research ways to improve them and implement measurable improvements
 
-User Story: As product owner, I want code to flow through my pipelines in a manner that ensures quality and reliable output for my users.
+User Story: As a product owner, I want code to flow through my pipelines in a manner that ensures quality and reliable output for my users.
 
 Effort Estimate: 1 Week
 
-Assigned To:
+Assigned To: ndh2, jv494, dl349
+
 
 Priority: Moderate
 
-Status: tbd
+Status: Not started
 
 
 
