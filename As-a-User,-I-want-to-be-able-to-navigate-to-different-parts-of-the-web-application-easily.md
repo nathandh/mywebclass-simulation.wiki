@@ -4,6 +4,8 @@ Acceptance Criteria: The site provides intuitive navigation to all areas of cont
 
 Story Point:
 
+Priority:
+
 Functional User Testing:
 Users should be able to click a link and see the view render new content which matches the links clicked.
 Users should be able to visibly see breadcrumbs that represent a logical path of pages visited. Clicking through breadcrumbs should result in visits to expected pages that match the content of what was clicked.
