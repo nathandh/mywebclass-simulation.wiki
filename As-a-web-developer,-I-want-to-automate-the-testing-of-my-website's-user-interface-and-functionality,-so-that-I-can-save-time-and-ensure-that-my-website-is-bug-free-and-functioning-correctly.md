@@ -2,9 +2,9 @@ As a web developer, I want to automate the testing of my website's user interfac
 
 Acceptance Criteria: All the tests have been completed and the website is bug-free.
 
-Story Point:
+Story Point: 13
 
-Priority:
+Priority: High
 
 Automated testing should cover all the major user flows on the website, including the sign-up process, login/logout, and navigation. Automated testing is able to report errors and bugs found during testing.
 
