@@ -2,7 +2,7 @@ As a User, I want to ensure my information is not abused, and be informed before
 
 Acceptance Criteria: The site should inform and prompt the user for acceptance where necessary to ensure compliance with standards such as the GDRP, CCPA, and other local legal entities.
 
-Story Point: 3
+Story Point: 2
 
 Priority: Low
 
@@ -24,6 +24,8 @@ Effort Estimate: 1/2 Sprint (1 week).
 
 Assigned To: ndh2
 
+
+T-Shirt Size: 2 (Small)
 
 Priority: Medium
 
