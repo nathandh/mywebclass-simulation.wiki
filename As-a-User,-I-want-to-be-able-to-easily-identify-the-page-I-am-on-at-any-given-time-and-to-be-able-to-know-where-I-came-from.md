@@ -7,7 +7,7 @@ Functional User Testing:
 
 Users should be able to visibly see breadcrumbs that represent a logical path of pages visited. Clicking through breadcrumbs should result in visits to expected pages that match the content of what was clicked.
 
-Story Point: 1
+Story Point: 5
 
 Priority: Low
 
@@ -30,6 +30,7 @@ Effort Estimate: 1/2 Sprint (1 week).
 
 Assigned To: ndh2, jv494, dl349
 
+T-Shirt Size: 5 (Medium)
 
 Priority: Medium
 
