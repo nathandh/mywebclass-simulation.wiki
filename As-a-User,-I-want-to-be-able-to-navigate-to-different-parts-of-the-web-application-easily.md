@@ -2,9 +2,9 @@ As a User, I want to be able to navigate to different parts of the web applicati
 
 Acceptance Criteria: The site provides intuitive navigation to all areas of content.
 
-Story Point:
+Story Point: 8
 
-Priority:
+Priority: High
 
 Functional User Testing:
 Users should be able to click a link and see the view render new content which matches the links clicked.
