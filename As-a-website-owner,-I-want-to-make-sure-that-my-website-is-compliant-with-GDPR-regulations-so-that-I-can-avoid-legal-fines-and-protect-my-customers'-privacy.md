@@ -22,11 +22,12 @@ Description: GDPR scanner is used to scan websites for potential GDPR violation
 
 Effort Estimate: 3 hours
 
-Assigned To:
+Assigned To: ndh2, jv494
+
 
 Priority: Moderate
 
-Status: Not started
+Status: Done
 
 ***
 
@@ -39,11 +40,12 @@ Description: The GDPR scanner would need to analyze the website for specific iss
 
 Effort Estimate: 3 hours
 
-Assigned To:
+Assigned To: ndh2, jv494, dl349
+
 
 Priority: High
 
-Status: Not started
+Status: In progress
 
 ***
 
@@ -56,11 +58,12 @@ Description: The GDPR scanner would need to analyze the website for specific iss
 
 Effort Estimate: 3 hours
 
-Assigned To:
+Assigned To:ndl349
+
 
 Priority: High
 
-Status: Not started
+Status: In progress
 
 
 
