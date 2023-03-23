@@ -22,11 +22,10 @@ Description: Ensure legal compliance in user information handling via modals and
 
 Effort Estimate: 1 Sprint (2 weeks).
 
-Assigned To:
+Assigned To: ndh2
+
 
 Priority: Medium
 
-Status: Todo.
-
-Notes: Start TBD.
+Status: Done
 
