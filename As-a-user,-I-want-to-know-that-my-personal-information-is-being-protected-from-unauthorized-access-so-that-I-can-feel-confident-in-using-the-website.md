@@ -20,10 +20,9 @@ Description: Privacy policies ensure users have access to all the information th
 
 Effort Estimate: 1 Week
 
-Assigned To:
+Assigned To: jv494
+
 
 Priority: High
-
-Status: Not started
 
 
