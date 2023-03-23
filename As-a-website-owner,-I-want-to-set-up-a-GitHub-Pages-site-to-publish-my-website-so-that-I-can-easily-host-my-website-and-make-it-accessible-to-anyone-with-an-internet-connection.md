@@ -2,9 +2,9 @@ As a website owner, I want to set up a GitHub Pages site to publish my website s
 
 Acceptance criteria: The website should be accessible to anyone with an internet connection once it's published on GitHub Pages. The website should be tested to ensure that all pages are accessible and working properly.
 
-Story Points:
+Story Points: 1
 
-Priority:
+Priority: High
 
 ## List Tasks related to this Story
 1. Enable GitHub Pages by going to the "Settings" tab of your repository, scrolling down to the "GitHub Pages" section, and selecting a source branch (e.g., "main" or "gh-pages").
