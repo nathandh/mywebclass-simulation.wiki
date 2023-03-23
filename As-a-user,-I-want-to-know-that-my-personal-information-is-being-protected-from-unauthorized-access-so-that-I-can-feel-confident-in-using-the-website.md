@@ -2,9 +2,9 @@ As a user, I want to know that my personal information is being protected from u
 
 Acceptance Criteria: The website should comply with relevant privacy laws and regulations, such as GDPR or CCPA, to demonstrate a commitment to protecting the user's personal information.
 
-Story Point:
+Story Point: 1
 
-Priority:
+Priority: High
 
 ## List of Tasks related to this item
 1. Create a comprehensive privacy policy that includes required disclosures and consent forms.
