@@ -2,9 +2,9 @@ As a product owner, I expect the web application to be easily searched by Google
 
 Acceptance Criteria: The site should have a robots.txt file and have some optimizations to be crawled by sites such as Google.
 
-Story Point:
+Story Point: 5
 
-Priority:
+Priority: Medium
 
 ## List Tasks related to this Story
 1. Create Robots.txt File
