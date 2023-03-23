@@ -27,6 +27,9 @@ Effort Estimate: 1 week
 Assigned To: ndh2, jv494, dl349
 
 
+T-Shirt Size: 8 (Large)
+
+
 Priority: Medium
 
 Status: Done
@@ -43,6 +46,9 @@ Description: Automated test results identified issues and bugs which are fixed t
 Effort Estimate: 2 Weeks
 
 Assigned To: ndh2, jv494, dl349
+
+
+T-Shirt Size: 1 (Tiny)
 
 
 Priority: Moderate
@@ -62,6 +68,9 @@ Description: Automated test results identified issues and bugs which are fixed t
 Effort Estimate: 2 Weeks
 
 Assigned To: dl349
+
+
+T-Shirt Size: 14 (Medium)
 
 
 Priority: Moderate
