@@ -20,7 +20,7 @@ As a User, I want to ensure my information is not abused and be informed before 
 
 Description: Ensure legal compliance in user information handling via modals and user acceptance checks.
 
-Effort Estimate: 1 Sprint (2 weeks).
+Effort Estimate: 1/2 Sprint (1 week).
 
 Assigned To: ndh2
 
