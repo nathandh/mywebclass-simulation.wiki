@@ -4,6 +4,8 @@ Acceptance Criteria: The website should comply with relevant privacy laws and re
 
 Story Point:
 
+Priority:
+
 ## List of Tasks related to this item
 1. Create a comprehensive privacy policy that includes required disclosures and consent forms.
 
