@@ -21,10 +21,16 @@ User Story: As a website owner, I want to set up a GitHub Pages site to publish 
 Description: Enabling GitHub Pages allows you to host a website directly from your GitHub repository. 
 
 Effort Estimate: 1 hour
-Assigned To:
+
+
+Assigned To: ndh2, dl349
+
+
 
 Priority: Moderate
-Status: tbd
+
+
+Status: Done
 
 
 
