@@ -2,7 +2,7 @@ As a product owner, I expect the web application to be easily searched by Google
 
 Acceptance Criteria: The site should have a robots.txt file and have some optimizations to be crawled by sites such as Google.
 
-Story Point: 5
+Story Point: 11
 
 Priority: Medium
 
@@ -26,6 +26,7 @@ Effort Estimate: 1/2 Sprint (1 week).
 
 Assigned To: jv494
 
+T-Shirt Size: 5 (Medium)
 
 Priority: Medium
 
@@ -50,6 +51,7 @@ Effort Estimate: 20 hours
 
 Assigned To: ndh2, jv494, dl349
 
+T-Shirt Size: 5 (Medium)
 
 Priority: Medium
 
@@ -68,6 +70,7 @@ Effort Estimate: 6 hours
 
 Assigned To: jv494
 
+T-Shirt Size: 1 (Tiny)
 
 Priority: Moderate
 
