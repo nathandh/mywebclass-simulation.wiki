@@ -2,7 +2,7 @@ As a web developer, I want to automate the testing of my website's user interfac
 
 Acceptance Criteria: All the tests have been completed and the website is bug-free.
 
-Story Point: 13
+Story Point: 14
 
 Priority: High
 
@@ -20,7 +20,7 @@ Task Title: Write test scripts using the Playwright framework to automate testin
 
 User Story: As a web developer, I want to automate the testing of my website's user interface and functionality, so that I can save time and ensure that my website is bug-free and functioning correctly.
 
-Description: The playwright run the automated test scripts, interacting with the website as a user would to identify any bugs or issues.
+Description: The playwright runs the automated test scripts, interacting with the website as a user would to identify any bugs or issues.
 
 Effort Estimate: 1 week
 
@@ -70,7 +70,7 @@ Effort Estimate: 2 Weeks
 Assigned To: dl349
 
 
-T-Shirt Size: 14 (Medium)
+T-Shirt Size: 5 (Medium)
 
 
 Priority: Moderate
