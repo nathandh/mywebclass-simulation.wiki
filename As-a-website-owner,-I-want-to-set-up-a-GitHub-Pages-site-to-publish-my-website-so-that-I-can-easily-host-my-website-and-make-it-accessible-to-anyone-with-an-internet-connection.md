@@ -2,7 +2,7 @@ As a website owner, I want to set up a GitHub Pages site to publish my website s
 
 Acceptance criteria: The website should be accessible to anyone with an internet connection once it's published on GitHub Pages. The website should be tested to ensure that all pages are accessible and working properly.
 
-Story Points: 1
+Story Points: 2
 
 Priority: High
 
@@ -25,7 +25,7 @@ Effort Estimate: 1 hour
 
 Assigned To: ndh2, dl349
 
-
+T-Shirt Size: 2 (Small)
 
 Priority: Moderate
 
