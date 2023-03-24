@@ -2,7 +2,7 @@ As a product owner, I want code to flow through my pipelines in a manner that en
 
 Acceptance Criteria: CI/CD is set up on the application pipeline through Docker to allow high-quality code at all times.
 
-Story Point: 8
+Story Point: 19
 
 Priority: High
 
@@ -18,7 +18,7 @@ Task Title: Use and Setup Docker for management of CI/CD
 
 User Story(s):
 
-As product owner, I want code to flow through my pipelines in a manner that ensures quality and reliable output for my users.
+As a product owner, I want code to flow through my pipelines in a manner that ensures quality and reliable output for my users.
 
 
 Description: Ensure we manage the application pipeline with Docker for CI/CD.
@@ -27,6 +27,7 @@ Effort Estimate: 1 Sprint (2 weeks).
 
 Assigned To: ndh2
 
+T-Shirt Size: 2 (Small)
 
 Priority: Medium
 
@@ -48,6 +49,7 @@ Effort Estimate: 1 Sprint (2 weeks).
 
 Assigned To: ndh2, jv494
 
+T-Shirt Size: 1 (Tiny)
 
 Priority: Medium
 
@@ -66,6 +68,7 @@ Effort Estimate: 1 Week
 
 Assigned To: ndh2, jv494, dl349
 
+T-Shirt Size: 8 (Large)
 
 Priority: Moderate
 
@@ -82,6 +85,7 @@ Effort Estimate: 1 Week
 
 Assigned To: ndh2, jv494, dl349
 
+T-Shirt Size: 8 (Large)
 
 Priority: Moderate
 
