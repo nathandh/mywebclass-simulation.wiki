@@ -2,7 +2,7 @@ As a product owner, I want to be able to measure behavior on the site and get in
 
 Acceptance Criteria: The site should have the capability to provide useful insights and data about our Users.
 
-Story Point: 3
+Story Point: 1
 
 Priority: Low
 
@@ -23,6 +23,7 @@ Effort Estimate: 1/2 Sprint (1 week).
 
 Assigned To: jv494, dl349
 
+T-Shirt Size: 1 (Tiny)
 
 Priority: Medium
 
