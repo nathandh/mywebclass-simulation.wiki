@@ -60,7 +60,7 @@ Description: The GDPR scanner would need to analyze the website for specific iss
 
 Effort Estimate: 3 hours
 
-Assigned To:ndl349
+Assigned To: ndl349
 
 T-Shirt Size: 2 (Small)
 
