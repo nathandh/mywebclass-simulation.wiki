@@ -2,7 +2,7 @@ As a website owner, I want to make sure that my website is compliant with GDPR r
 
 Acceptance Criteria: The website is in compliance with GDPR regulation
 
-Story Point: 8
+Story Point: 5
 
 Priority: High
 
@@ -24,6 +24,7 @@ Effort Estimate: 3 hours
 
 Assigned To: ndh2, jv494
 
+T-Shirt Size: 1 (Tiny)
 
 Priority: Moderate
 
@@ -42,6 +43,7 @@ Effort Estimate: 3 hours
 
 Assigned To: ndh2, jv494, dl349
 
+T-Shirt Size: 2 (Small)
 
 Priority: High
 
@@ -60,6 +62,7 @@ Effort Estimate: 3 hours
 
 Assigned To:ndl349
 
+T-Shirt Size: 2 (Small)
 
 Priority: High
 
