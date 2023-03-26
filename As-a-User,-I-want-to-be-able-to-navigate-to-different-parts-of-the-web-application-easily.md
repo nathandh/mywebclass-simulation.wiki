@@ -2,7 +2,7 @@ As a User, I want to be able to navigate to different parts of the web applicati
 
 Acceptance Criteria: The site provides intuitive navigation to all areas of content.
 
-Story Point: 7
+Story Point: 10
 
 Priority: High
 
@@ -50,7 +50,7 @@ Effort Estimate: 1/2 Sprint (1 week).
 Assigned To: ndh2, jv494, dl349
 
 
-T-Shirt Size: 5 (Medium)
+T-Shirt Size: 8 (Large)
 
 Priority: Low
 
