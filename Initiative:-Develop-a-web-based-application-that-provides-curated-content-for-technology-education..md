@@ -7,6 +7,7 @@ Develop a web-based application that provides curated content for technology edu
 * MyWebClass Site Creation
 * MyWebClass Should Be Search Engine Friendly and Provide Usage Analytics
 * Setup Automatic Deployment and Testing (CI/CD)
+* Setup a sales funnel for promoting mywebclass to educators.
 
 
 ## Test plan
